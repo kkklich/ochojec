@@ -1,0 +1,22 @@
+# Googlebot musi odczytać znacznik noindex na stronie logowania.
+User-agent: Googlebot
+Allow: /$
+Allow: /?
+Allow: /index.html$
+Allow: /index.html?
+Disallow: /
+
+# Wyszukiwanie i trenowanie modeli AI.
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: CCBot
+Disallow: /
+
+User-agent: *
+Disallow: /

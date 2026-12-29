@@ -18,6 +18,12 @@ Każdy, kto ma kopię pakietu, może sprawdzać hasła offline. Używaj długieg
 
 Przy ograniczonym dostępie online wymagaj uwierzytelnienia na serwerze przed wydaniem HTML i całego katalogu `dane`. Zabezpiecz również repozytorium i archiwa. Do zmiany hasła potrzeba ponownego zaszyfrowania całego pakietu. Wcześniejsze kopie pozostaną dostępne ze starym hasłem.
 
+## Indeksowanie
+
+Strona zawiera znacznik `noindex`. Plik `robots.txt` pozwala Googlebotowi pobrać stronę logowania, żeby odczytał ten znacznik. Pozostałym robotom, w tym botom AI, zabrania pobierania całej witryny. Reguły obowiązują tylko roboty, które je respektują.
+
+Konfiguracja zakłada, że mapa zajmuje całą domenę lub subdomenę. Plik musi być dostępny pod adresem `/robots.txt`. Jeśli mapa działa w podkatalogu, np. `/ochojec/`, dostosuj ścieżki do tego prefiksu i połącz reguły z głównym plikiem hosta, aby nie objęły innych stron.
+
 ## Testy
 
 W katalogu projektu uruchom `node tests/login.test.mjs` (Node.js 22, bez dodatkowych pakietów). Testy sprawdzają strukturę plików oraz działanie logowania na sztucznej mapie z losowym hasłem. Po zmianie skryptu w HTML zaktualizuj skrót SHA-256 w `script-src` zgodnie z wartością wskazaną przez pierwszy test.
